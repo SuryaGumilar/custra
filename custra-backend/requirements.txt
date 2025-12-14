@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlmodel
+psycopg2-binary
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+scikit-learn
+pandas
+joblib
+python-dotenv
+bcrypt==4.3.0
+xgboost
+SQLAlchemy
+pydantic
