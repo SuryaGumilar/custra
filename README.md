@@ -22,3 +22,11 @@ https://drive.google.com/drive/folders/1tS55MjulUH2rjPLtoqhhAY_oWjRAE3dY?usp=sha
 
 #### Aplikasi web yang sudah di deploy:
 1. Akses custra.vercel.app di browser
+
+### Informasi Login
+Terdapat 2 akun sales dengan username yang berbeda, namun passwordnya sama.
+username: sales_a
+password: agentPass123!
+
+username: sales_b
+password: agentPass123!
